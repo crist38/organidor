@@ -1,0 +1,4 @@
+customtkinter
+firebase-admin
+fpdf
+Pillow
